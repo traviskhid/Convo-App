@@ -1,0 +1,843 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		048BDC452E91F92300F2523F /* ConvoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048BDC442E91F92300F2523F /* ConvoApp.swift */; };
+		048BDC472E91F92300F2523F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048BDC462E91F92300F2523F /* ContentView.swift */; };
+		048BDC492E91F92500F2523F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 048BDC482E91F92500F2523F /* Assets.xcassets */; };
+		048BDC4C2E91F92500F2523F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 048BDC4B2E91F92500F2523F /* Preview Assets.xcassets */; };
+		048BDC562E91F92500F2523F /* ConvoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048BDC552E91F92500F2523F /* ConvoTests.swift */; };
+		048BDC602E91F92500F2523F /* ConvoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048BDC5F2E91F92500F2523F /* ConvoUITests.swift */; };
+		048BDC622E91F92500F2523F /* ConvoUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 048BDC612E91F92500F2523F /* ConvoUITestsLaunchTests.swift */; };
+/* Added app source files */
+		04A000012F00000000000001 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000002F00000000000001 /* FeedView.swift */; };
+		04A000032F00000000000001 /* LocalSphereView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000022F00000000000001 /* LocalSphereView.swift */; };
+		04A000052F00000000000001 /* CreateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000042F00000000000001 /* CreateView.swift */; };
+		04A000072F00000000000001 /* ChatListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000062F00000000000001 /* ChatListView.swift */; };
+		04A000092F00000000000001 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000082F00000000000001 /* ProfileView.swift */; };
+		04A0000B2F00000000000001 /* ChatDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0000A2F00000000000001 /* ChatDetailView.swift */; };
+		04A0000D2F00000000000001 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0000C2F00000000000001 /* NotificationsView.swift */; };
+		04A0000F2F00000000000001 /* ChatRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0000E2F00000000000001 /* ChatRow.swift */; };
+		04A000112F00000000000001 /* MessageBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000102F00000000000001 /* MessageBubble.swift */; };
+		04A000132F00000000000001 /* NotificationBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000122F00000000000001 /* NotificationBadge.swift */; };
+		04A000152F00000000000001 /* PostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000142F00000000000001 /* PostView.swift */; };
+		04A000172F00000000000001 /* StoryCircleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000162F00000000000001 /* StoryCircleView.swift */; };
+		04A000192F00000000000001 /* TypingIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000182F00000000000001 /* TypingIndicatorView.swift */; };
+		04A0001B2F00000000000001 /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0001A2F00000000000001 /* DataService.swift */; };
+		04A0001D2F00000000000001 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0001C2F00000000000001 /* NotificationManager.swift */; };
+		04A0001F2F00000000000001 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0001E2F00000000000001 /* Constants.swift */; };
+		04A000212F00000000000001 /* ViewExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000202F00000000000001 /* ViewExtensions.swift */; };
+		04A000232F00000000000001 /* FeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000222F00000000000001 /* FeedViewModel.swift */; };
+		04A000252F00000000000001 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000242F00000000000001 /* ChatViewModel.swift */; };
+		04A000332F00000000000002 /* CreateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000322F00000000000002 /* CreateViewModel.swift */; };
+		04A000272F00000000000001 /* Post.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000262F00000000000001 /* Post.swift */; };
+		04A000292F00000000000001 /* Story.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000282F00000000000001 /* Story.swift */; };
+		04A0002B2F00000000000001 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0002A2F00000000000001 /* Message.swift */; };
+		04A0002D2F00000000000001 /* LocalPost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0002C2F00000000000001 /* LocalPost.swift */; };
+		04A0002F2F00000000000001 /* Chat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0002E2F00000000000001 /* Chat.swift */; };
+		04A000312F00000000000001 /* Notification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000302F00000000000001 /* Notification.swift */; };
+        04A000382F00000000000001 /* StoryViewerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00100FF00000000000001 /* StoryViewerView.swift */; };
+		04A0003A2F00000000000001 /* LiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A000392F00000000000001 /* LiveView.swift */; };
+		04A0003C2F00000000000001 /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A0003B2F00000000000001 /* PermissionsManager.swift */; };
+		04B00102FF00000000000001 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00101FF00000000000001 /* SplashView.swift */; };
+		04B00110FF00000000000001 /* CameraController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B0010FFF00000000000001 /* CameraController.swift */; };
+		04B00112FF00000000000001 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00111FF00000000000001 /* CameraPreviewView.swift */; };
+		04B00114FF00000000000001 /* LiveSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00113FF00000000000001 /* LiveSession.swift */; };
+		04B00116FF00000000000001 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00115FF00000000000001 /* AuthService.swift */; };
+		04B00120FF00000000000001 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00121FF00000000000001 /* LoginView.swift */; };
+		04B00122FF00000000000001 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00123FF00000000000001 /* RegisterView.swift */; };
+		04B00124FF00000000000001 /* PasswordField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00125FF00000000000001 /* PasswordField.swift */; };
+		04B00128FF00000000000001 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00127FF00000000000001 /* AuthViewModel.swift */; };
+		04B00132FF00000000000001 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00131FF00000000000001 /* UserProfile.swift */; };
+		04B00134FF00000000000001 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00133FF00000000000001 /* EditProfileView.swift */; };
+		04B00136FF00000000000001 /* ForgotPasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00135FF00000000000001 /* ForgotPasswordView.swift */; };
+		04B00138FF00000000000001 /* ForgotPasswordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00137FF00000000000001 /* ForgotPasswordViewModel.swift */; };
+		04B00140FF00000000000001 /* EnhancedLiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00139FF00000000000001 /* EnhancedLiveView.swift */; };
+		04B00142FF00000000000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00141FF00000000000001 /* SettingsView.swift */; };
+		04B00144FF00000000000001 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00143FF00000000000001 /* SearchView.swift */; };
+		04B00146FF00000000000001 /* AnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00145FF00000000000001 /* AnalyticsService.swift */; };
+		04B00148FF00000000000001 /* AnalyticsDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00147FF00000000000001 /* AnalyticsDashboardView.swift */; };
+		04B00150FF00000000000001 /* OfflineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00149FF00000000000001 /* OfflineManager.swift */; };
+		04B00152FF00000000000001 /* EnhancedChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00151FF00000000000001 /* EnhancedChatView.swift */; };
+		04B00154FF00000000000001 /* MediaPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00153FF00000000000001 /* MediaPickerView.swift */; };
+		04B00156FF00000000000001 /* StoryCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00155FF00000000000001 /* StoryCameraView.swift */; };
+		04B00158FF00000000000001 /* NotificationCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00157FF00000000000001 /* NotificationCenterView.swift */; };
+		04B00160FF00000000000001 /* EnhancedProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B00159FF00000000000001 /* EnhancedProfileView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		048BDC522E91F92500F2523F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 048BDC392E91F92300F2523F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 048BDC402E91F92300F2523F;
+			remoteInfo = Convo;
+		};
+		048BDC5C2E91F92500F2523F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 048BDC392E91F92300F2523F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 048BDC402E91F92300F2523F;
+			remoteInfo = Convo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		048BDC412E91F92300F2523F /* Convo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Convo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		048BDC442E91F92300F2523F /* ConvoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvoApp.swift; sourceTree = "<group>"; };
+		048BDC462E91F92300F2523F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		048BDC482E91F92500F2523F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		048BDC4B2E91F92500F2523F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		048BDC512E91F92500F2523F /* ConvoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConvoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		048BDC552E91F92500F2523F /* ConvoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvoTests.swift; sourceTree = "<group>"; };
+		048BDC5B2E91F92500F2523F /* ConvoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConvoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		048BDC5F2E91F92500F2523F /* ConvoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvoUITests.swift; sourceTree = "<group>"; };
+		048BDC612E91F92500F2523F /* ConvoUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvoUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* Added app source file references */
+		04A000002F00000000000001 /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		04A000022F00000000000001 /* LocalSphereView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalSphereView.swift; sourceTree = "<group>"; };
+		04A000042F00000000000001 /* CreateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateView.swift; sourceTree = "<group>"; };
+		04A000062F00000000000001 /* ChatListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListView.swift; sourceTree = "<group>"; };
+		04A000082F00000000000001 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		04A0000A2F00000000000001 /* ChatDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatDetailView.swift; sourceTree = "<group>"; };
+		04A0000C2F00000000000001 /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsView.swift; sourceTree = "<group>"; };
+		04A0000E2F00000000000001 /* ChatRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatRow.swift; sourceTree = "<group>"; };
+		04A000102F00000000000001 /* MessageBubble.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageBubble.swift; sourceTree = "<group>"; };
+		04A000122F00000000000001 /* NotificationBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationBadge.swift; sourceTree = "<group>"; };
+		04A000142F00000000000001 /* PostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostView.swift; sourceTree = "<group>"; };
+		04A000162F00000000000001 /* StoryCircleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryCircleView.swift; sourceTree = "<group>"; };
+		04A000182F00000000000001 /* TypingIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TypingIndicatorView.swift; sourceTree = "<group>"; };
+		04A0001A2F00000000000001 /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
+		04A0001C2F00000000000001 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		04A0001E2F00000000000001 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		04A000202F00000000000001 /* ViewExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewExtensions.swift; sourceTree = "<group>"; };
+		04A000222F00000000000001 /* FeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewModel.swift; sourceTree = "<group>"; };
+		04A000242F00000000000001 /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		04A000322F00000000000002 /* CreateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateViewModel.swift; sourceTree = "<group>"; };
+		04A000262F00000000000001 /* Post.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Post.swift; sourceTree = "<group>"; };
+		04A000282F00000000000001 /* Story.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Story.swift; sourceTree = "<group>"; };
+		04A0002A2F00000000000001 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		04A0002C2F00000000000001 /* LocalPost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalPost.swift; sourceTree = "<group>"; };
+		04A0002E2F00000000000001 /* Chat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chat.swift; sourceTree = "<group>"; };
+		04A000302F00000000000001 /* Notification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notification.swift; sourceTree = "<group>"; };
+        04B00100FF00000000000001 /* StoryViewerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryViewerView.swift; sourceTree = "<group>"; };
+		04A000392F00000000000001 /* LiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveView.swift; sourceTree = "<group>"; };
+		04A0003B2F00000000000001 /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
+		04B00101FF00000000000001 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		04B0010FFF00000000000001 /* CameraController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraController.swift; sourceTree = "<group>"; };
+		04B00111FF00000000000001 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		04B00113FF00000000000001 /* LiveSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSession.swift; sourceTree = "<group>"; };
+		04B00115FF00000000000001 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		04B00121FF00000000000001 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		04B00123FF00000000000001 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		04B00125FF00000000000001 /* PasswordField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordField.swift; sourceTree = "<group>"; };
+		04B00127FF00000000000001 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		04B00131FF00000000000001 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		04B00133FF00000000000001 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		04B00135FF00000000000001 /* ForgotPasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordView.swift; sourceTree = "<group>"; };
+		04B00137FF00000000000001 /* ForgotPasswordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Convo/ViewModels/ForgotPasswordViewModel.swift"; sourceTree = "<group>"; };
+		04B00139FF00000000000001 /* EnhancedLiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnhancedLiveView.swift; sourceTree = "<group>"; };
+		04B00141FF00000000000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		04B00143FF00000000000001 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		04B00145FF00000000000001 /* AnalyticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AnalyticsService.swift"; sourceTree = "<group>"; };
+		04B00147FF00000000000001 /* AnalyticsDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsDashboardView.swift; sourceTree = "<group>"; };
+		04B00149FF00000000000001 /* OfflineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OfflineManager.swift"; sourceTree = "<group>"; };
+		04B00151FF00000000000001 /* EnhancedChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EnhancedChatView.swift"; sourceTree = "<group>"; };
+		04B00153FF00000000000001 /* MediaPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MediaPickerView.swift"; sourceTree = "<group>"; };
+		04B00155FF00000000000001 /* StoryCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StoryCameraView.swift"; sourceTree = "<group>"; };
+		04B00157FF00000000000001 /* NotificationCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationCenterView.swift; sourceTree = "<group>"; };
+		04B00159FF00000000000001 /* EnhancedProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnhancedProfileView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		048BDC3E2E91F92300F2523F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC4E2E91F92500F2523F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC582E91F92500F2523F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		048BDC382E91F92300F2523F = {
+			isa = PBXGroup;
+			children = (
+				048BDC432E91F92300F2523F /* Convo */,
+				048BDC542E91F92500F2523F /* ConvoTests */,
+				048BDC5E2E91F92500F2523F /* ConvoUITests */,
+				048BDC422E91F92300F2523F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		048BDC422E91F92300F2523F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				048BDC412E91F92300F2523F /* Convo.app */,
+				048BDC512E91F92500F2523F /* ConvoTests.xctest */,
+				048BDC5B2E91F92500F2523F /* ConvoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		048BDC432E91F92300F2523F /* Convo */ = {
+			isa = PBXGroup;
+			children = (
+				048BDC442E91F92300F2523F /* ConvoApp.swift */,
+				048BDC462E91F92300F2523F /* ContentView.swift */,
+				048BDC482E91F92500F2523F /* Assets.xcassets */,
+				048BDC4A2E91F92500F2523F /* Preview Content */,
+				04A000322F00000000000001 /* Models */,
+				04A000332F00000000000001 /* Services */,
+				04A000342F00000000000001 /* Utils */,
+				04A000352F00000000000001 /* ViewModels */,
+				04A000362F00000000000001 /* Views */,
+			);
+			path = Convo;
+			sourceTree = "<group>";
+		};
+		04A000322F00000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				04A000262F00000000000001 /* Post.swift */,
+				04A000282F00000000000001 /* Story.swift */,
+				04A0002A2F00000000000001 /* Message.swift */,
+				04A0002C2F00000000000001 /* LocalPost.swift */,
+				04A0002E2F00000000000001 /* Chat.swift */,
+				04A000302F00000000000001 /* Notification.swift */,
+				04B00113FF00000000000001 /* LiveSession.swift */,
+				04B00131FF00000000000001 /* UserProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		04A000332F00000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				04A0001A2F00000000000001 /* DataService.swift */,
+				04A0001C2F00000000000001 /* NotificationManager.swift */,
+				04A0003B2F00000000000001 /* PermissionsManager.swift */,
+				04B0010FFF00000000000001 /* CameraController.swift */,
+				04B00115FF00000000000001 /* AuthService.swift */,
+				04B00145FF00000000000001 /* AnalyticsService.swift */,
+				04B00149FF00000000000001 /* OfflineManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		04A000342F00000000000001 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				04A0001E2F00000000000001 /* Constants.swift */,
+				04A000202F00000000000001 /* ViewExtensions.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		04A000352F00000000000001 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				04A000222F00000000000001 /* FeedViewModel.swift */,
+				04A000242F00000000000001 /* ChatViewModel.swift */,
+				04A000322F00000000000002 /* CreateViewModel.swift */,
+				04B00127FF00000000000001 /* AuthViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		04A000372F00000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				04A0000E2F00000000000001 /* ChatRow.swift */,
+				04A000102F00000000000001 /* MessageBubble.swift */,
+				04A000122F00000000000001 /* NotificationBadge.swift */,
+				04A000142F00000000000001 /* PostView.swift */,
+				04A000162F00000000000001 /* StoryCircleView.swift */,
+				04A000182F00000000000001 /* TypingIndicatorView.swift */,
+				04B00111FF00000000000001 /* CameraPreviewView.swift */,
+				04B00125FF00000000000001 /* PasswordField.swift */,
+				04B00151FF00000000000001 /* EnhancedChatView.swift */,
+				04B00153FF00000000000001 /* MediaPickerView.swift */,
+				04B00155FF00000000000001 /* StoryCameraView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		04A000362F00000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				04A000002F00000000000001 /* FeedView.swift */,
+				04A000022F00000000000001 /* LocalSphereView.swift */,
+				04A000042F00000000000001 /* CreateView.swift */,
+				04A000062F00000000000001 /* ChatListView.swift */,
+				04A000082F00000000000001 /* ProfileView.swift */,
+				04B00133FF00000000000001 /* EditProfileView.swift */,
+				04B00135FF00000000000001 /* ForgotPasswordView.swift */,
+				04B00139FF00000000000001 /* EnhancedLiveView.swift */,
+				04B00141FF00000000000001 /* SettingsView.swift */,
+				04B00143FF00000000000001 /* SearchView.swift */,
+				04B00147FF00000000000001 /* AnalyticsDashboardView.swift */,
+				04A0000A2F00000000000001 /* ChatDetailView.swift */,
+				04A0000C2F00000000000001 /* NotificationsView.swift */,
+                04B00100FF00000000000001 /* StoryViewerView.swift */,
+				04A000392F00000000000001 /* LiveView.swift */,
+				04B00101FF00000000000001 /* SplashView.swift */,
+				04B00121FF00000000000001 /* LoginView.swift */,
+				04B00123FF00000000000001 /* RegisterView.swift */,
+				04B00157FF00000000000001 /* NotificationCenterView.swift */,
+				04B00159FF00000000000001 /* EnhancedProfileView.swift */,
+				04A000372F00000000000001 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		048BDC4A2E91F92500F2523F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				048BDC4B2E91F92500F2523F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		048BDC542E91F92500F2523F /* ConvoTests */ = {
+			isa = PBXGroup;
+			children = (
+				048BDC552E91F92500F2523F /* ConvoTests.swift */,
+			);
+			path = ConvoTests;
+			sourceTree = "<group>";
+		};
+		048BDC5E2E91F92500F2523F /* ConvoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				048BDC5F2E91F92500F2523F /* ConvoUITests.swift */,
+				048BDC612E91F92500F2523F /* ConvoUITestsLaunchTests.swift */,
+			);
+			path = ConvoUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		048BDC402E91F92300F2523F /* Convo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048BDC652E91F92500F2523F /* Build configuration list for PBXNativeTarget "Convo" */;
+			buildPhases = (
+				048BDC3D2E91F92300F2523F /* Sources */,
+				048BDC3E2E91F92300F2523F /* Frameworks */,
+				048BDC3F2E91F92300F2523F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Convo;
+			productName = Convo;
+			productReference = 048BDC412E91F92300F2523F /* Convo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		048BDC502E91F92500F2523F /* ConvoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048BDC682E91F92500F2523F /* Build configuration list for PBXNativeTarget "ConvoTests" */;
+			buildPhases = (
+				048BDC4D2E91F92500F2523F /* Sources */,
+				048BDC4E2E91F92500F2523F /* Frameworks */,
+				048BDC4F2E91F92500F2523F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				048BDC532E91F92500F2523F /* PBXTargetDependency */,
+			);
+			name = ConvoTests;
+			productName = ConvoTests;
+			productReference = 048BDC512E91F92500F2523F /* ConvoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		048BDC5A2E91F92500F2523F /* ConvoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 048BDC6B2E91F92500F2523F /* Build configuration list for PBXNativeTarget "ConvoUITests" */;
+			buildPhases = (
+				048BDC572E91F92500F2523F /* Sources */,
+				048BDC582E91F92500F2523F /* Frameworks */,
+				048BDC592E91F92500F2523F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				048BDC5D2E91F92500F2523F /* PBXTargetDependency */,
+			);
+			name = ConvoUITests;
+			productName = ConvoUITests;
+			productReference = 048BDC5B2E91F92500F2523F /* ConvoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		048BDC392E91F92300F2523F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					048BDC402E91F92300F2523F = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					048BDC502E91F92500F2523F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 048BDC402E91F92300F2523F;
+					};
+					048BDC5A2E91F92500F2523F = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = 048BDC402E91F92300F2523F;
+					};
+				};
+			};
+			buildConfigurationList = 048BDC3C2E91F92300F2523F /* Build configuration list for PBXProject "Convo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 048BDC382E91F92300F2523F;
+			productRefGroup = 048BDC422E91F92300F2523F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				048BDC402E91F92300F2523F /* Convo */,
+				048BDC502E91F92500F2523F /* ConvoTests */,
+				048BDC5A2E91F92500F2523F /* ConvoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		048BDC3F2E91F92300F2523F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				048BDC4C2E91F92500F2523F /* Preview Assets.xcassets in Resources */,
+				048BDC492E91F92500F2523F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC4F2E91F92500F2523F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC592E91F92500F2523F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		048BDC3D2E91F92300F2523F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				048BDC472E91F92300F2523F /* ContentView.swift in Sources */,
+				048BDC452E91F92300F2523F /* ConvoApp.swift in Sources */,
+				04A0001B2F00000000000001 /* DataService.swift in Sources */,
+				04A0001D2F00000000000001 /* NotificationManager.swift in Sources */,
+				04A0003C2F00000000000001 /* PermissionsManager.swift in Sources */,
+				04A0001F2F00000000000001 /* Constants.swift in Sources */,
+				04A000212F00000000000001 /* ViewExtensions.swift in Sources */,
+				04A000272F00000000000001 /* Post.swift in Sources */,
+				04A000292F00000000000001 /* Story.swift in Sources */,
+				04A0002B2F00000000000001 /* Message.swift in Sources */,
+				04A0002D2F00000000000001 /* LocalPost.swift in Sources */,
+				04A0002F2F00000000000001 /* Chat.swift in Sources */,
+				04A000312F00000000000001 /* Notification.swift in Sources */,
+				04B00114FF00000000000001 /* LiveSession.swift in Sources */,
+				04A000232F00000000000001 /* FeedViewModel.swift in Sources */,
+				04A000252F00000000000001 /* ChatViewModel.swift in Sources */,
+				04A000332F00000000000002 /* CreateViewModel.swift in Sources */,
+				04A000012F00000000000001 /* FeedView.swift in Sources */,
+				04A000032F00000000000001 /* LocalSphereView.swift in Sources */,
+				04A000052F00000000000001 /* CreateView.swift in Sources */,
+				04A000072F00000000000001 /* ChatListView.swift in Sources */,
+				04A000092F00000000000001 /* ProfileView.swift in Sources */,
+				04A0000B2F00000000000001 /* ChatDetailView.swift in Sources */,
+				04A0000D2F00000000000001 /* NotificationsView.swift in Sources */,
+				04A0000F2F00000000000001 /* ChatRow.swift in Sources */,
+				04A000112F00000000000001 /* MessageBubble.swift in Sources */,
+				04A000132F00000000000001 /* NotificationBadge.swift in Sources */,
+				04A000152F00000000000001 /* PostView.swift in Sources */,
+				04A000172F00000000000001 /* StoryCircleView.swift in Sources */,
+				04A000192F00000000000001 /* TypingIndicatorView.swift in Sources */,
+				04A000382F00000000000001 /* StoryViewerView.swift in Sources */,
+				04A0003A2F00000000000001 /* LiveView.swift in Sources */,
+				04B00102FF00000000000001 /* SplashView.swift in Sources */,
+				04B00110FF00000000000001 /* CameraController.swift in Sources */,
+				04B00112FF00000000000001 /* CameraPreviewView.swift in Sources */,
+				04B00116FF00000000000001 /* AuthService.swift in Sources */,
+				04B00128FF00000000000001 /* AuthViewModel.swift in Sources */,
+				04B00138FF00000000000001 /* ForgotPasswordViewModel.swift in Sources */,
+				04B00120FF00000000000001 /* LoginView.swift in Sources */,
+				04B00122FF00000000000001 /* RegisterView.swift in Sources */,
+				04B00124FF00000000000001 /* PasswordField.swift in Sources */,
+				04B00132FF00000000000001 /* UserProfile.swift in Sources */,
+				04B00134FF00000000000001 /* EditProfileView.swift in Sources */,
+				04B00136FF00000000000001 /* ForgotPasswordView.swift in Sources */,
+				04B00140FF00000000000001 /* EnhancedLiveView.swift in Sources */,
+				04B00142FF00000000000001 /* SettingsView.swift in Sources */,
+				04B00144FF00000000000001 /* SearchView.swift in Sources */,
+				04B00146FF00000000000001 /* AnalyticsService.swift in Sources */,
+				04B00148FF00000000000001 /* AnalyticsDashboardView.swift in Sources */,
+				04B00150FF00000000000001 /* OfflineManager.swift in Sources */,
+				04B00152FF00000000000001 /* EnhancedChatView.swift in Sources */,
+				04B00154FF00000000000001 /* MediaPickerView.swift in Sources */,
+				04B00156FF00000000000001 /* StoryCameraView.swift in Sources */,
+				04B00158FF00000000000001 /* NotificationCenterView.swift in Sources */,
+				04B00160FF00000000000001 /* EnhancedProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC4D2E91F92500F2523F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				048BDC562E91F92500F2523F /* ConvoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		048BDC572E91F92500F2523F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				048BDC622E91F92500F2523F /* ConvoUITestsLaunchTests.swift in Sources */,
+				048BDC602E91F92500F2523F /* ConvoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		048BDC532E91F92500F2523F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 048BDC402E91F92300F2523F /* Convo */;
+			targetProxy = 048BDC522E91F92500F2523F /* PBXContainerItemProxy */;
+		};
+		048BDC5D2E91F92500F2523F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 048BDC402E91F92300F2523F /* Convo */;
+			targetProxy = 048BDC5C2E91F92500F2523F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		048BDC632E91F92500F2523F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		048BDC642E91F92500F2523F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		048BDC662E91F92500F2523F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Convo/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.Convo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		048BDC672E91F92500F2523F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Convo/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.Convo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		048BDC692E91F92500F2523F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.ConvoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Convo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Convo";
+			};
+			name = Debug;
+		};
+		048BDC6A2E91F92500F2523F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.ConvoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Convo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Convo";
+			};
+			name = Release;
+		};
+		048BDC6C2E91F92500F2523F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.ConvoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Convo;
+			};
+			name = Debug;
+		};
+		048BDC6D2E91F92500F2523F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.traviskhid.ConvoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Convo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		048BDC3C2E91F92300F2523F /* Build configuration list for PBXProject "Convo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048BDC632E91F92500F2523F /* Debug */,
+				048BDC642E91F92500F2523F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048BDC652E91F92500F2523F /* Build configuration list for PBXNativeTarget "Convo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048BDC662E91F92500F2523F /* Debug */,
+				048BDC672E91F92500F2523F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048BDC682E91F92500F2523F /* Build configuration list for PBXNativeTarget "ConvoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048BDC692E91F92500F2523F /* Debug */,
+				048BDC6A2E91F92500F2523F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		048BDC6B2E91F92500F2523F /* Build configuration list for PBXNativeTarget "ConvoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				048BDC6C2E91F92500F2523F /* Debug */,
+				048BDC6D2E91F92500F2523F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 048BDC392E91F92300F2523F /* Project object */;
+}
